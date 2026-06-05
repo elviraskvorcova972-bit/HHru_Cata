@@ -1,6 +1,10 @@
 import { createSlice } from "@reduxjs/toolkit"
 import type { PayloadAction } from "@reduxjs/toolkit"
 
+type Vacancy = {
+    id: string;
+};
+
 type VacanciesState = {
     items: Vacancy[],
     loading: boolean,

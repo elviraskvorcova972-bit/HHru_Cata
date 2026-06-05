@@ -4,5 +4,5 @@ export type VacanciesListProps = {
 }
 
 export function VacanciesList() {
-
+    return <div>Список вакансий пока пустой</div>
 }

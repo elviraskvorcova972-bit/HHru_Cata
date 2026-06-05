@@ -44,17 +44,17 @@ export function SidebarFilters({
                         type="text"
                         value={skillInput}
                         onChange={(e) => setSkillInput(e.target.value)}
+                        onKeyDown={(e) => {
+                            if(e.key === 'Enter') {
+                                handleAddSkill();
+                            }
+                        }}
                         placeholder='Навыки'
                     />
                     <button
                         className={styles.button}
                         type='button'
                         onClick={handleAddSkill}
-                        onKeyDown={(e) => {
-                            if(e.key === 'Enter') {
-                                handleAddSkill
-                            }
-                        }}
                     >
                     <img src={plus} alt="плюс" />
                     </button>

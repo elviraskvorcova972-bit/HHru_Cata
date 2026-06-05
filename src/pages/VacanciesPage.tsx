@@ -4,8 +4,20 @@ import { VacanciesList } from "../components/VacanciesList/VacanciesList"
 import { SearchBar } from "../components/SearchBar/SearchBar"
 import { VacanciesPagination } from "../components/VacanciesPagination/VacanciesPagination"
 import { SidebarFilters } from "../components/SidebarFilters/SidebarFilters"
+import { useDispatch, useSelector } from "react-redux"
+import type { RootState } from "../app/store"
+import {
+    addSkill,
+    removeSkill,
+    setSearch,
+    setSelectedArea,
+} from '../features/vacancies/vacanciesSlice'
 
 export function VacanciesPage() {
+    const dispatch = useDispatch();
+    const search = useSelector((state: RootState) => state.vacancies.search);
+    const selectedArea = useSelector((state: RootState) => state.vacancies.selectedArea);
+    const skills = useSelector((state: RootState) => state.vacancies.skills)
 
     return (
         <>
@@ -20,12 +32,21 @@ export function VacanciesPage() {
                         <span>по профессии Frontend-разработчик</span></h1>
                     </div>
                     <div>
-                        <SearchBar/>
+                        <SearchBar
+                        search={search}
+                        onSearchChange={(value) => dispatch(setSearch(value))}
+                        />
                     </div>
                 </div>
                 <div className={styles.contentSection}>
                     <div className={styles.sidebar}>
-                        <SidebarFilters/>
+                        <SidebarFilters
+                        skills={skills}
+                        selectedArea={selectedArea}
+                        onAreaChange={(value) => dispatch(setSelectedArea(value))}
+                        onAddSkill={(skill) => dispatch(addSkill(skill))}
+                        onRemoveSkill={(skill) => dispatch(removeSkill(skill))}
+                        />
                     </div>
                     <div className={styles.mainContent}>
                         <VacanciesList/>

@@ -1,0 +1,55 @@
+.header{
+    display: flex;
+    padding: 15px 20px;
+    gap: 24px;
+    position: sticky;
+}
+
+.header_hh{
+    display: flex;
+    align-items: center;
+    gap: 500px;
+}
+
+.title{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.header_logo{
+    width: 30px;
+}
+
+.hh_title{
+    font-size: 16px;
+}
+
+.header_title{
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.header_dop{
+    display: flex;
+    align-items: center;
+}
+
+.info{
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.info h3 {
+    font-size: 14px;
+    color: #0F0F1080;
+    font-weight: normal;
+}
+
+button {
+  background: none;
+  border: none;
+  outline: none;
+  box-shadow: none;
+}

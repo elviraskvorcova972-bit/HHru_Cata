@@ -1,0 +1,31 @@
+.page_osnova{
+    display: flex;
+    width: 1000px;
+    margin: 0 auto;
+    justify-content: center;
+    flex-direction: column;
+    padding-top: 20px;
+}
+
+.page {
+    background-color: #EDF2FF;
+    min-height: 100vh;
+}
+
+.topSection{
+    display: flex;
+    align-items: center;
+    gap: 126px;
+    padding-bottom: 24px;
+}
+
+.topSection_title h1{
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.topSection_title span{
+    font-size: 20px;
+    color: #0F0F1080;
+    font-weight: 500;
+}
